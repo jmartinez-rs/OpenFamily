@@ -133,6 +133,45 @@ class ApiClient {
         });
     }
 
+    /** Uploads a raw binary file (PDF or image) with auth and filename headers. */
+    async putBinary<T>(endpoint: string, file: Blob, fileName: string): Promise<T> {
+        if (IS_DEMO) throw new ApiError('DEMO_UNAVAILABLE', 400);
+
+        const headers: Record<string, string> = {
+            'Content-Type': file.type || 'application/octet-stream',
+            'X-File-Name': encodeURIComponent(fileName),
+        };
+        const sentToken = this.token;
+        if (sentToken) {
+            headers['Authorization'] = `Bearer ${sentToken}`;
+        }
+
+        const response = await fetch(`${apiBase()}${endpoint}`, {
+            method: 'PUT',
+            body: file,
+            headers,
+        });
+
+        const contentType = response.headers.get('content-type') || '';
+        const data = contentType.includes('application/json') ? await response.json() : null;
+
+        if (!response.ok) {
+            if (response.status === 401 && sentToken === this.token) {
+                this.setToken(null);
+                localStorage.removeItem('user');
+                window.dispatchEvent(
+                    new CustomEvent(AUTH_EXPIRED_EVENT, {
+                        detail: data?.error || data?.message || 'Unauthorized',
+                    })
+                );
+            }
+            const detail = data?.error && typeof data?.message === 'string' && data.message !== data.error ? data.message : undefined;
+            throw new ApiError(data?.error || data?.message || `HTTP ${response.status}`, response.status, detail);
+        }
+
+        return data as T;
+    }
+
     async delete<T>(endpoint: string): Promise<T> {
         return this.request<T>(endpoint, { method: 'DELETE' });
     }

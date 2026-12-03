@@ -1,0 +1,107 @@
+{
+  "title": "Suivi des factures",
+  "subtitle": "Suivez les factures du foyer, les paiements et les justificatifs mois par mois.",
+  "prevYear": "Année précédente",
+  "nextYear": "Année suivante",
+  "manageServices": "Mes services",
+  "stats": {
+    "paidYear": "Payé cette année",
+    "paidMonths": "Mois réglés",
+    "pendingMonths": "Mois en attente ou partiels",
+    "billsPaid": "Factures payées"
+  },
+  "empty": {
+    "title": "Aucun service configuré",
+    "subtitle": "Ajoutez vos services habituels (électricité, eau, gaz, internet…) pour suivre chaque mois.",
+    "cta": "Configurer les services"
+  },
+  "monthStatus": {
+    "empty": "Aucune facture",
+    "pending": "À payer",
+    "partial": "Partiel",
+    "paid": "Payé"
+  },
+  "monthCard": {
+    "current": "Mois en cours",
+    "progress": "{{paid}} / {{total}} payés"
+  },
+  "monthDetail": {
+    "prevMonth": "Mois précédent",
+    "nextMonth": "Mois suivant",
+    "empty": "Aucun service ni facture enregistrée pour ce mois."
+  },
+  "status": {
+    "paid": "Payé",
+    "pending": "En attente"
+  },
+  "services": {
+    "title": "Services du foyer",
+    "subtitle": "Les services apparaissent automatiquement chaque mois à partir de la date choisie.",
+    "addTitle": "Nouveau service",
+    "editTitle": "Modifier le service",
+    "add": "Ajouter un service",
+    "name": "Nom du service",
+    "namePlaceholder": "Ex. : Électricité, Eau, Gaz, Internet",
+    "defaultAmount": "Montant estimé (optionnel)",
+    "dueDay": "Jour d'échéance habituel (optionnel)",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "Échéance le {{day}}",
+    "startFrom": "Actif depuis",
+    "applyFullYear": "Appliquer depuis janvier {{year}}",
+    "since": "Depuis {{month}} {{year}}",
+    "activeList": "Services actifs",
+    "archivedList": "Services archivés",
+    "none": "Aucun service actif pour le moment.",
+    "archive": "Archiver le service",
+    "restore": "Restaurer",
+    "created": "Service ajouté",
+    "updated": "Service mis à jour",
+    "deleted": "Service supprimé",
+    "confirmDelete": "Supprimer le service « {{name}} » ? Les factures déjà payées resteront dans l'historique.",
+    "errors": {
+      "nameRequired": "Veuillez saisir un nom de service."
+    }
+  },
+  "payment": {
+    "markPaidTitle": "Enregistrer un paiement",
+    "editTitle": "Modifier la facture",
+    "addOneOffTitle": "Ajouter une facture ponctuelle",
+    "addOneOff": "Ajouter une facture ponctuelle",
+    "oneOffBadge": "Ponctuelle",
+    "serviceName": "Service",
+    "amount": "Montant payé",
+    "paidOn": "Date de paiement",
+    "paidOnDate": "Payé le {{date}}",
+    "estimated": "Est. {{amount}}",
+    "notes": "Notes (optionnel)",
+    "notesPlaceholder": "Numéro de référence, prélèvement…",
+    "markPaid": "Marquer payé",
+    "savedPaid": "Paiement enregistré",
+    "savedPending": "Facture enregistrée en attente",
+    "deleted": "Facture supprimée",
+    "confirmDelete": "Supprimer l'entrée « {{name}} » de ce mois ?"
+  },
+  "receipt": {
+    "label": "Justificatif",
+    "short": "Justificatif",
+    "hint": "PDF, JPG, PNG ou WebP · max 5 Mo",
+    "choose": "Joindre un justificatif",
+    "view": "Voir le justificatif",
+    "replace": "Remplacer le justificatif",
+    "remove": "Retirer le justificatif",
+    "download": "Télécharger",
+    "openTab": "Ouvrir le PDF dans un nouvel onglet",
+    "pdfReady": "Document PDF prêt à consulter ou télécharger.",
+    "invalidType": "Seuls les fichiers PDF, JPEG, PNG ou WebP sont acceptés.",
+    "tooLarge": "Le fichier dépasse la limite de 5 Mo.",
+    "loadError": "Impossible de charger le justificatif.",
+    "demoUnavailable": "L'envoi de fichiers est désactivé en mode démo."
+  },
+  "errors": {
+    "load": "Impossible de charger les factures de cette année.",
+    "save": "Impossible d'enregistrer les modifications.",
+    "delete": "Impossible de supprimer l'entrée.",
+    "invalidAmount": "Saisissez un montant valide positif ou nul.",
+    "amountRequired": "Saisissez le montant payé."
+  }
+}

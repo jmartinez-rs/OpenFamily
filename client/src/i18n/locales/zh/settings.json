@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "跟踪家庭预算、支出和收入。",
+      "bills": "按月追踪家庭账单、付款记录和凭证。",
       "rewards": "管理孩子的零用钱和奖励。",
       "meals": "规划每周餐食。",
       "recipes": "家庭食谱簿。",
@@ -89,6 +90,8 @@
     "recurring_expenses": "定期支出",
     "recurring_expense_logs": "定期支出核对",
     "kakeibo_months": "家计簿月份",
+    "bill_services": "账单服务项目",
+    "bill_payments": "账单付款记录",
     "family_posts": "家庭动态",
     "family_post_seen": "动态阅读状态"
   },

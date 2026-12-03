@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "Familienbudget mit Ausgaben und Einnahmen.",
+      "bills": "Monatliche Übersicht von Haushaltsrechnungen, Zahlungen und Belegen.",
       "rewards": "Taschengeld und Belohnungen für Kinder.",
       "meals": "Wöchentlicher Essensplan.",
       "recipes": "Das Rezeptbuch der Familie.",
@@ -89,6 +90,8 @@
     "recurring_expenses": "Wiederkehrende Ausgaben",
     "recurring_expense_logs": "Abgehakte wiederkehrende Ausgaben",
     "kakeibo_months": "Kakeibo-Monate",
+    "bill_services": "Rechnungsdienste",
+    "bill_payments": "Rechnungszahlungen",
     "family_posts": "Familienbeiträge",
     "family_post_seen": "Lesestatus der Beiträge"
   },

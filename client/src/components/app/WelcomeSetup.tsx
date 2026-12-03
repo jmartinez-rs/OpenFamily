@@ -21,6 +21,7 @@ const MODULES: Array<{ key: string; labelKey: string; descKey: string }> = [
     { key: 'recipes', labelKey: 'nav:items.recipes', descKey: 'settings:modules.descriptions.recipes' },
     { key: 'pantry', labelKey: 'nav:items.pantry', descKey: 'settings:modules.descriptions.pantry' },
     { key: 'budget', labelKey: 'nav:items.budget', descKey: 'settings:modules.descriptions.budget' },
+    { key: 'bills', labelKey: 'nav:items.bills', descKey: 'settings:modules.descriptions.bills' },
     { key: 'rewards', labelKey: 'nav:items.rewards', descKey: 'settings:modules.descriptions.rewards' },
     { key: 'planning', labelKey: 'nav:items.planning', descKey: 'settings:modules.descriptions.planning' },
     { key: 'notes', labelKey: 'settings:modules.names.notes', descKey: 'settings:modules.descriptions.notes' },

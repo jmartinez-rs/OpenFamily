@@ -11,6 +11,7 @@ const router = Router();
 // are deliberately NOT in this list and can never be disabled.
 export const TOGGLEABLE_MODULES = [
     'budget',
+    'bills',
     'rewards',
     'meals',
     'recipes',

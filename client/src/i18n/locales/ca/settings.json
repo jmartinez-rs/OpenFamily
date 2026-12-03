@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "Seguiment del pressupost familiar, les despeses i els ingressos.",
+      "bills": "Control mensual de factures, pagaments de serveis i comprovants.",
       "rewards": "Diners de butxaca i recompenses dels infants.",
       "meals": "Planificació setmanal dels àpats.",
       "recipes": "Receptari familiar.",
@@ -89,6 +90,8 @@
     "recurring_expenses": "Despeses recurrents",
     "recurring_expense_logs": "Controls de despeses recurrents",
     "kakeibo_months": "Mesos de kakeibo",
+    "bill_services": "Serveis de factures",
+    "bill_payments": "Pagaments de factures",
     "family_posts": "Publicacions familiars",
     "family_post_seen": "Estat de lectura de la publicació"
   },

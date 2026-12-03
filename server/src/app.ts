@@ -12,6 +12,7 @@ import appointmentsRoutes from './routes/appointments';
 import recipesRoutes from './routes/recipes';
 import mealPlansRoutes from './routes/mealPlans';
 import budgetRoutes from './routes/budget';
+import billsRoutes from './routes/bills';
 import familyRoutes from './routes/family';
 import dashboardRoutes from './routes/dashboard';
 import planningRoutes from './routes/planning';
@@ -137,6 +138,7 @@ app.use('/api/posts', express.json({ limit: '3mb' }));
 const defaultJsonParser = express.json({ limit: '1mb' });
 app.use((req, res, next) => (
     req.path.replace(/\/+$/, '').toLowerCase() === '/api/data/import'
+    || /^\/api\/bills\/payments\/[^/]+\/receipt\/?$/i.test(req.path)
         ? next()
         : defaultJsonParser(req, res, next)
 ));
@@ -235,6 +237,7 @@ app.use('/api/appointments', appointmentsRoutes);
 app.use('/api/recipes', recipesRoutes);
 app.use('/api/meal-plans', mealPlansRoutes);
 app.use('/api/budget', budgetRoutes);
+app.use('/api/bills', billsRoutes);
 app.use('/api/family', familyRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/planning', planningRoutes);

@@ -390,4 +390,55 @@ export const coreMigrations: readonly Migration[] = [
             'ALTER TABLE users ADD COLUMN notify_task_assigned BOOLEAN NOT NULL DEFAULT true',
         ],
     },
+    {
+        // Bills control (routes/bills): family recurring utility services, monthly
+        // payments per service, and attached receipt files (PDF or image) stored
+        // in PostgreSQL so no extra container volume is required.
+        id: 'core/0019-bills',
+        statements: [
+            `CREATE TABLE bill_services (
+                id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+                user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                name VARCHAR(120) NOT NULL,
+                default_amount DECIMAL(12, 2) CHECK (default_amount IS NULL OR default_amount >= 0),
+                due_day SMALLINT CHECK (due_day IS NULL OR due_day BETWEEN 1 AND 31),
+                start_year SMALLINT NOT NULL CHECK (start_year BETWEEN 2000 AND 2100),
+                start_month SMALLINT NOT NULL CHECK (start_month BETWEEN 1 AND 12),
+                is_active BOOLEAN NOT NULL DEFAULT true,
+                sort_order INTEGER NOT NULL DEFAULT 0,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )`,
+            'CREATE INDEX idx_bill_services_user ON bill_services(user_id)',
+            `CREATE TABLE bill_payments (
+                id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+                user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                service_id UUID REFERENCES bill_services(id) ON DELETE SET NULL,
+                service_name VARCHAR(120) NOT NULL,
+                year SMALLINT NOT NULL CHECK (year BETWEEN 2000 AND 2100),
+                month SMALLINT NOT NULL CHECK (month BETWEEN 1 AND 12),
+                status VARCHAR(20) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'paid')),
+                amount DECIMAL(12, 2) CHECK (amount IS NULL OR amount >= 0),
+                paid_on DATE,
+                notes TEXT,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )`,
+            'CREATE INDEX idx_bill_payments_user_year_month ON bill_payments(user_id, year, month)',
+            `CREATE UNIQUE INDEX idx_bill_payments_unique_service_month
+                ON bill_payments(user_id, service_id, year, month)
+                WHERE service_id IS NOT NULL`,
+            `CREATE TABLE bill_receipts (
+                id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+                payment_id UUID NOT NULL UNIQUE REFERENCES bill_payments(id) ON DELETE CASCADE,
+                user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+                file_name VARCHAR(255) NOT NULL,
+                mime_type VARCHAR(100) NOT NULL,
+                size_bytes INTEGER NOT NULL CHECK (size_bytes > 0),
+                data BYTEA NOT NULL,
+                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            )`,
+            'CREATE INDEX idx_bill_receipts_user ON bill_receipts(user_id)',
+        ],
+    },
 ];

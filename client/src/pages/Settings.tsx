@@ -45,6 +45,8 @@ interface ImportCounts {
     kakeibo_months?: number;
     family_posts?: number;
     family_post_seen?: number;
+    bill_services?: number;
+    bill_payments?: number;
 }
 
 const CURRENCIES = [
@@ -379,6 +381,7 @@ const AiAssistantCard: React.FC<{ isParent: boolean }> = ({ isParent }) => {
 // dedicated settings label (for modules without a nav entry).
 const MODULE_DEFINITIONS: { key: string; labelKey: string; descKey: string }[] = [
     { key: 'budget', labelKey: 'nav:items.budget', descKey: 'settings:modules.descriptions.budget' },
+    { key: 'bills', labelKey: 'nav:items.bills', descKey: 'settings:modules.descriptions.bills' },
     { key: 'rewards', labelKey: 'nav:items.rewards', descKey: 'settings:modules.descriptions.rewards' },
     { key: 'meals', labelKey: 'nav:items.meals', descKey: 'settings:modules.descriptions.meals' },
     { key: 'recipes', labelKey: 'nav:items.recipes', descKey: 'settings:modules.descriptions.recipes' },

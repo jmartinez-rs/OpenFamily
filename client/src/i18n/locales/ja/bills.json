@@ -1,0 +1,107 @@
+{
+  "title": "請求書管理",
+  "subtitle": "光熱費や通信費などの支払いと領収書を月ごとに管理します。",
+  "prevYear": "前年",
+  "nextYear": "翌年",
+  "manageServices": "サービス一覧",
+  "stats": {
+    "paidYear": "今年の支払合計",
+    "paidMonths": "支払済みの月",
+    "pendingMonths": "未払い・一部の月",
+    "billsPaid": "支払済みの請求"
+  },
+  "empty": {
+    "title": "サービスがまだ登録されていません",
+    "subtitle": "電気・水道・ガス・インターネットなどの定期サービスを登録して月ごとに管理しましょう。",
+    "cta": "サービスを登録"
+  },
+  "monthStatus": {
+    "empty": "請求なし",
+    "pending": "未払い",
+    "partial": "一部支払済",
+    "paid": "支払済"
+  },
+  "monthCard": {
+    "current": "今月",
+    "progress": "{{paid}} / {{total}} 件支払済"
+  },
+  "monthDetail": {
+    "prevMonth": "前月",
+    "nextMonth": "翌月",
+    "empty": "この月に登録されたサービスや請求はありません。"
+  },
+  "status": {
+    "paid": "支払済",
+    "pending": "未払い"
+  },
+  "services": {
+    "title": "定期サービス",
+    "subtitle": "指定した月から毎月自動的に表示されます。",
+    "addTitle": "新しいサービス",
+    "editTitle": "サービスを編集",
+    "add": "サービスを追加",
+    "name": "サービス名",
+    "namePlaceholder": "例：電気、水道、ガス、インターネット",
+    "defaultAmount": "目安金額（任意）",
+    "dueDay": "毎月の支払日（任意）",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "毎月{{day}}日",
+    "startFrom": "開始月",
+    "applyFullYear": "{{year}}年1月から適用",
+    "since": "{{year}}年{{month}}から",
+    "activeList": "有効なサービス",
+    "archivedList": "アーカイブ済み",
+    "none": "有効なサービスはまだありません。",
+    "archive": "アーカイブ",
+    "restore": "復元",
+    "created": "サービスを追加しました",
+    "updated": "サービスを更新しました",
+    "deleted": "サービスを削除しました",
+    "confirmDelete": "サービス「{{name}}」を削除しますか？支払済みの履歴は残ります。",
+    "errors": {
+      "nameRequired": "サービス名を入力してください。"
+    }
+  },
+  "payment": {
+    "markPaidTitle": "支払いを記録",
+    "editTitle": "請求を編集",
+    "addOneOffTitle": "単発の請求を追加",
+    "addOneOff": "単発の請求を追加",
+    "oneOffBadge": "単発",
+    "serviceName": "サービス",
+    "amount": "支払金額",
+    "paidOn": "支払日",
+    "paidOnDate": "{{date}} 支払済",
+    "estimated": "目安 {{amount}}",
+    "notes": "メモ（任意）",
+    "notesPlaceholder": "受付番号、口座振替など…",
+    "markPaid": "支払済にする",
+    "savedPaid": "支払いを記録しました",
+    "savedPending": "未払いとして保存しました",
+    "deleted": "請求を削除しました",
+    "confirmDelete": "今月の「{{name}}」の記録を削除しますか？"
+  },
+  "receipt": {
+    "label": "領収書",
+    "short": "領収書",
+    "hint": "PDF・JPG・PNG・WebP · 最大 5 MB",
+    "choose": "領収書を添付",
+    "view": "領収書を見る",
+    "replace": "領収書を差し替え",
+    "remove": "領収書を削除",
+    "download": "ダウンロード",
+    "openTab": "新しいタブで PDF を開く",
+    "pdfReady": "PDF を表示またはダウンロードできます。",
+    "invalidType": "PDF・JPEG・PNG・WebP ファイルのみ対応しています。",
+    "tooLarge": "ファイルサイズが 5 MB を超えています。",
+    "loadError": "領収書を読み込めませんでした。",
+    "demoUnavailable": "デモモードではファイルをアップロードできません。"
+  },
+  "errors": {
+    "load": "この年の請求データを読み込めませんでした。",
+    "save": "変更を保存できませんでした。",
+    "delete": "記録を削除できませんでした。",
+    "invalidAmount": "0 以上の有効な金額を入力してください。",
+    "amountRequired": "支払金額を入力してください。"
+  }
+}
