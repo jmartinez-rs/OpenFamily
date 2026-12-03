@@ -87,6 +87,8 @@
     "family_posts": "家族の投稿",
     "family_settings": "家族の設定",
     "kakeibo_months": "家計簿の月",
+    "bill_services": "請求サービス",
+    "bill_payments": "請求の支払い",
     "meal_plans": "献立",
     "recipes": "レシピ",
     "recurring_expense_logs": "定期的な支出の確認記録",
@@ -138,6 +140,7 @@
     "descriptions": {
       "ai": "すばやく記録・整理するためのスマートアシスタント。",
       "budget": "家族の予算管理、支出と収入。",
+      "bills": "毎月の請求書・支払い・領収書の管理。",
       "integrations": "外部サービスとの連携（Mealie、Home Assistantなど）。",
       "kiosk": "家で共有する画面向けの全画面表示。",
       "meals": "1週間の献立。",

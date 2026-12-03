@@ -25,6 +25,7 @@ const PORTABLE_EXCLUSIONS = [
     'integration_credentials_and_configuration',
     'ai_provider_credentials_and_configuration',
     'migration_history',
+    'bill_receipt_files',
 ] as const;
 
 // user_id is never trusted from the import file. importRows() always forces
@@ -108,6 +109,14 @@ const IMPORT_COLUMNS: Record<string, ReadonlySet<string>> = {
     pantry_items: new Set([
         'id', 'name', 'quantity', 'unit', 'location', 'expires_on', 'barcode', 'notes',
         'created_at', 'updated_at',
+    ]),
+    bill_services: new Set([
+        'id', 'name', 'default_amount', 'due_day', 'start_year', 'start_month',
+        'is_active', 'sort_order', 'created_at', 'updated_at',
+    ]),
+    bill_payments: new Set([
+        'id', 'service_id', 'service_name', 'year', 'month', 'status', 'amount',
+        'paid_on', 'notes', 'created_at', 'updated_at',
     ]),
 };
 
@@ -276,6 +285,8 @@ router.get('/export', requireParent, async (req: AuthRequest, res) => {
             familyPosts,
             familyPostSeen,
             pantryItems,
+            billServices,
+            billPayments,
         ] = await Promise.all([
             query(
                 `SELECT currency, disabled_modules, custom_categories, kakeibo_pillars
@@ -343,6 +354,8 @@ router.get('/export', requireParent, async (req: AuthRequest, res) => {
                 [userId]
             ),
             query('SELECT * FROM pantry_items WHERE user_id = $1', [userId]),
+            query('SELECT * FROM bill_services WHERE user_id = $1', [userId]),
+            query('SELECT * FROM bill_payments WHERE user_id = $1', [userId]),
         ]);
 
         const exportData = {
@@ -377,6 +390,8 @@ router.get('/export', requireParent, async (req: AuthRequest, res) => {
             family_posts: familyPosts.rows,
             family_post_seen: familyPostSeen.rows,
             pantry_items: pantryItems.rows,
+            bill_services: billServices.rows,
+            bill_payments: billPayments.rows,
         };
 
         return res.json({ success: true, data: exportData });
@@ -764,6 +779,14 @@ router.post('/import', requireParent, importBodyParser, async (req: AuthRequest,
 
         await importRows('family_notes', importData.family_notes);
         await importRows('pantry_items', importData.pantry_items);
+
+        await importRows('bill_services', importData.bill_services);
+        const billServiceIds = await loadOwnedIds(client, 'bill_services', userId);
+        await importRows('bill_payments', importData.bill_payments, (row) => {
+            const serviceId = sourceId(row.service_id);
+            row.service_id = serviceId && billServiceIds.has(serviceId) ? serviceId : null;
+            return row;
+        });
 
         // Earliest month each item was marked paid in the file, as the migration
         // does: an old file may hold marks from before the item's creation date.

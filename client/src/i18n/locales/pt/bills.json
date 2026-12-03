@@ -1,0 +1,107 @@
+{
+  "title": "Controle de Contas",
+  "subtitle": "Acompanhe as contas da casa, pagamentos e comprovantes mês a mês.",
+  "prevYear": "Ano anterior",
+  "nextYear": "Próximo ano",
+  "manageServices": "Meus serviços",
+  "stats": {
+    "paidYear": "Pago no ano",
+    "paidMonths": "Meses pagos",
+    "pendingMonths": "Meses pendentes ou parciais",
+    "billsPaid": "Contas pagas"
+  },
+  "empty": {
+    "title": "Nenhum serviço configurado",
+    "subtitle": "Adicione seus serviços recorrentes (luz, água, gás, internet…) para acompanhar cada mês.",
+    "cta": "Configurar serviços"
+  },
+  "monthStatus": {
+    "empty": "Sem contas",
+    "pending": "Pendente",
+    "partial": "Parcial",
+    "paid": "Pago"
+  },
+  "monthCard": {
+    "current": "Mês atual",
+    "progress": "{{paid}} / {{total}} pagos"
+  },
+  "monthDetail": {
+    "prevMonth": "Mês anterior",
+    "nextMonth": "Próximo mês",
+    "empty": "Nenhum serviço ou conta registrada para este mês."
+  },
+  "status": {
+    "paid": "Pago",
+    "pending": "Pendente"
+  },
+  "services": {
+    "title": "Serviços da casa",
+    "subtitle": "Os serviços aparecem automaticamente todo mês a partir da data escolhida.",
+    "addTitle": "Novo serviço",
+    "editTitle": "Editar serviço",
+    "add": "Adicionar serviço",
+    "name": "Nome do serviço",
+    "namePlaceholder": "Ex.: Luz, Água, Gás, Internet",
+    "defaultAmount": "Valor estimado (opcional)",
+    "dueDay": "Dia habitual de vencimento (opcional)",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "Vence dia {{day}}",
+    "startFrom": "Ativo desde",
+    "applyFullYear": "Aplicar desde janeiro de {{year}}",
+    "since": "Desde {{month}} de {{year}}",
+    "activeList": "Serviços ativos",
+    "archivedList": "Serviços arquivados",
+    "none": "Nenhum serviço ativo ainda.",
+    "archive": "Arquivar serviço",
+    "restore": "Restaurar",
+    "created": "Serviço adicionado",
+    "updated": "Serviço atualizado",
+    "deleted": "Serviço excluído",
+    "confirmDelete": "Excluir o serviço \"{{name}}\"? Os pagamentos já registrados serão mantidos no histórico.",
+    "errors": {
+      "nameRequired": "Informe o nome do serviço."
+    }
+  },
+  "payment": {
+    "markPaidTitle": "Registrar pagamento",
+    "editTitle": "Editar conta",
+    "addOneOffTitle": "Adicionar conta avulsa",
+    "addOneOff": "Adicionar conta avulsa",
+    "oneOffBadge": "Avulsa",
+    "serviceName": "Serviço",
+    "amount": "Valor pago",
+    "paidOn": "Data do pagamento",
+    "paidOnDate": "Pago em {{date}}",
+    "estimated": "Est. {{amount}}",
+    "notes": "Notas (opcional)",
+    "notesPlaceholder": "Número do comprovante, débito automático…",
+    "markPaid": "Marcar como pago",
+    "savedPaid": "Pagamento registrado",
+    "savedPending": "Conta salva como pendente",
+    "deleted": "Conta excluída",
+    "confirmDelete": "Excluir o registro de \"{{name}}\" deste mês?"
+  },
+  "receipt": {
+    "label": "Comprovante",
+    "short": "Comprovante",
+    "hint": "PDF, JPG, PNG ou WebP · máx. 5 MB",
+    "choose": "Anexar comprovante",
+    "view": "Ver comprovante",
+    "replace": "Substituir comprovante",
+    "remove": "Remover comprovante",
+    "download": "Baixar",
+    "openTab": "Abrir PDF em nova aba",
+    "pdfReady": "Documento PDF pronto para visualizar ou baixar.",
+    "invalidType": "Apenas arquivos PDF, JPEG, PNG ou WebP são aceitos.",
+    "tooLarge": "O arquivo excede o limite de 5 MB.",
+    "loadError": "Não foi possível carregar o comprovante.",
+    "demoUnavailable": "O envio de arquivos está desativado no modo demo."
+  },
+  "errors": {
+    "load": "Não foi possível carregar as contas deste ano.",
+    "save": "Não foi possível salvar as alterações.",
+    "delete": "Não foi possível excluir o registro.",
+    "invalidAmount": "Informe um valor válido maior ou igual a zero.",
+    "amountRequired": "Informe o valor pago."
+  }
+}

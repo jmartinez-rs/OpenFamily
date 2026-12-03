@@ -1,0 +1,107 @@
+{
+  "title": "Rechnungskontrolle",
+  "subtitle": "Verwalten Sie Haushaltsrechnungen, Zahlungen und Belege Monat für Monat.",
+  "prevYear": "Vorheriges Jahr",
+  "nextYear": "Nächstes Jahr",
+  "manageServices": "Meine Dienste",
+  "stats": {
+    "paidYear": "Dieses Jahr bezahlt",
+    "paidMonths": "Bezahlte Monate",
+    "pendingMonths": "Offene oder teilweise Monate",
+    "billsPaid": "Bezahlte Rechnungen"
+  },
+  "empty": {
+    "title": "Noch keine Dienste eingerichtet",
+    "subtitle": "Fügen Sie wiederkehrende Dienste (Strom, Wasser, Gas, Internet…) hinzu, um jeden Monat zu verfolgen.",
+    "cta": "Dienste einrichten"
+  },
+  "monthStatus": {
+    "empty": "Keine Rechnungen",
+    "pending": "Offen",
+    "partial": "Teilweise",
+    "paid": "Bezahlt"
+  },
+  "monthCard": {
+    "current": "Aktueller Monat",
+    "progress": "{{paid}} / {{total}} bezahlt"
+  },
+  "monthDetail": {
+    "prevMonth": "Vorheriger Monat",
+    "nextMonth": "Nächster Monat",
+    "empty": "Für diesen Monat sind keine Dienste oder Rechnungen eingetragen."
+  },
+  "status": {
+    "paid": "Bezahlt",
+    "pending": "Offen"
+  },
+  "services": {
+    "title": "Haushaltsdienste",
+    "subtitle": "Dienste erscheinen ab dem gewählten Datum jeden Monat automatisch.",
+    "addTitle": "Neuer Dienst",
+    "editTitle": "Dienst bearbeiten",
+    "add": "Dienst hinzufügen",
+    "name": "Name des Dienstes",
+    "namePlaceholder": "z. B. Strom, Wasser, Gas, Internet",
+    "defaultAmount": "Geschätzter Betrag (optional)",
+    "dueDay": "Üblicher Fälligkeitstag (optional)",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "Fällig am {{day}}.",
+    "startFrom": "Aktiv ab",
+    "applyFullYear": "Ab Januar {{year}} anwenden",
+    "since": "Seit {{month}} {{year}}",
+    "activeList": "Aktive Dienste",
+    "archivedList": "Archivierte Dienste",
+    "none": "Noch keine aktiven Dienste.",
+    "archive": "Dienst archivieren",
+    "restore": "Wiederherstellen",
+    "created": "Dienst hinzugefügt",
+    "updated": "Dienst aktualisiert",
+    "deleted": "Dienst gelöscht",
+    "confirmDelete": "Dienst „{{name}}“ löschen? Bereits bezahlte Rechnungen bleiben im Verlauf erhalten.",
+    "errors": {
+      "nameRequired": "Bitte geben Sie einen Namen ein."
+    }
+  },
+  "payment": {
+    "markPaidTitle": "Zahlung erfassen",
+    "editTitle": "Rechnung bearbeiten",
+    "addOneOffTitle": "Einmalige Rechnung hinzufügen",
+    "addOneOff": "Einmalige Rechnung hinzufügen",
+    "oneOffBadge": "Einmalig",
+    "serviceName": "Dienst",
+    "amount": "Bezahlter Betrag",
+    "paidOn": "Zahlungsdatum",
+    "paidOnDate": "Bezahlt am {{date}}",
+    "estimated": "Ca. {{amount}}",
+    "notes": "Notizen (optional)",
+    "notesPlaceholder": "Referenznummer, Lastschrift…",
+    "markPaid": "Als bezahlt markieren",
+    "savedPaid": "Zahlung erfasst",
+    "savedPending": "Rechnung als offen gespeichert",
+    "deleted": "Rechnung gelöscht",
+    "confirmDelete": "Eintrag „{{name}}“ für diesen Monat löschen?"
+  },
+  "receipt": {
+    "label": "Beleg",
+    "short": "Beleg",
+    "hint": "PDF, JPG, PNG oder WebP · max. 5 MB",
+    "choose": "Beleg anhängen",
+    "view": "Beleg ansehen",
+    "replace": "Beleg ersetzen",
+    "remove": "Beleg entfernen",
+    "download": "Herunterladen",
+    "openTab": "PDF in neuem Tab öffnen",
+    "pdfReady": "PDF-Dokument bereit zum Ansehen oder Herunterladen.",
+    "invalidType": "Nur PDF-, JPEG-, PNG- oder WebP-Dateien sind erlaubt.",
+    "tooLarge": "Die Datei überschreitet das Limit von 5 MB.",
+    "loadError": "Beleg konnte nicht geladen werden.",
+    "demoUnavailable": "Datei-Uploads sind im Demomodus deaktiviert."
+  },
+  "errors": {
+    "load": "Rechnungen für dieses Jahr konnten nicht geladen werden.",
+    "save": "Änderungen konnten nicht gespeichert werden.",
+    "delete": "Eintrag konnte nicht gelöscht werden.",
+    "invalidAmount": "Geben Sie einen gültigen Betrag ab 0 ein.",
+    "amountRequired": "Geben Sie den bezahlten Betrag ein."
+  }
+}

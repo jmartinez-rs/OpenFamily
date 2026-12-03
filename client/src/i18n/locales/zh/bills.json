@@ -1,0 +1,107 @@
+{
+  "title": "账单管理",
+  "subtitle": "按月记录家庭水电、网络等账单、付款日期和凭证。",
+  "prevYear": "上一年",
+  "nextYear": "下一年",
+  "manageServices": "我的服务",
+  "stats": {
+    "paidYear": "本年已付",
+    "paidMonths": "已付清月份",
+    "pendingMonths": "待付或部分付款月份",
+    "billsPaid": "已付账单"
+  },
+  "empty": {
+    "title": "尚未配置服务项目",
+    "subtitle": "添加常用服务（电费、水费、燃气、宽带…）即可按月追踪付款状态。",
+    "cta": "配置服务"
+  },
+  "monthStatus": {
+    "empty": "无账单",
+    "pending": "待付款",
+    "partial": "部分已付",
+    "paid": "已付清"
+  },
+  "monthCard": {
+    "current": "本月",
+    "progress": "已付 {{paid}} / {{total}}"
+  },
+  "monthDetail": {
+    "prevMonth": "上个月",
+    "nextMonth": "下个月",
+    "empty": "本月暂无服务或账单记录。"
+  },
+  "status": {
+    "paid": "已付款",
+    "pending": "待付款"
+  },
+  "services": {
+    "title": "家庭服务项目",
+    "subtitle": "服务将从所选月份起每月自动显示。",
+    "addTitle": "新增服务",
+    "editTitle": "编辑服务",
+    "add": "添加服务",
+    "name": "服务名称",
+    "namePlaceholder": "例如：电费、水费、燃气费、宽带",
+    "defaultAmount": "参考金额（可选）",
+    "dueDay": "常规缴费日（可选）",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "每月 {{day}} 日到期",
+    "startFrom": "启用时间",
+    "applyFullYear": "从 {{year}} 年 1 月起应用",
+    "since": "自 {{year}} 年 {{month}}",
+    "activeList": "启用中的服务",
+    "archivedList": "已归档的服务",
+    "none": "暂无启用中的服务。",
+    "archive": "归档服务",
+    "restore": "恢复",
+    "created": "已添加服务",
+    "updated": "已更新服务",
+    "deleted": "已删除服务",
+    "confirmDelete": "确定删除服务「{{name}}」吗？已付款的历史账单仍会保留。",
+    "errors": {
+      "nameRequired": "请输入服务名称。"
+    }
+  },
+  "payment": {
+    "markPaidTitle": "记录付款",
+    "editTitle": "编辑账单",
+    "addOneOffTitle": "添加单次账单",
+    "addOneOff": "添加单次账单",
+    "oneOffBadge": "单次",
+    "serviceName": "服务",
+    "amount": "实付金额",
+    "paidOn": "付款日期",
+    "paidOnDate": "付款于 {{date}}",
+    "estimated": "参考 {{amount}}",
+    "notes": "备注（可选）",
+    "notesPlaceholder": "交易单号、自动扣款…",
+    "markPaid": "标记为已付",
+    "savedPaid": "付款已记录",
+    "savedPending": "账单已保存为待付款",
+    "deleted": "账单已删除",
+    "confirmDelete": "确定删除本月「{{name}}」的记录吗？"
+  },
+  "receipt": {
+    "label": "凭证",
+    "short": "凭证",
+    "hint": "PDF、JPG、PNG 或 WebP · 最大 5 MB",
+    "choose": "上传凭证",
+    "view": "查看凭证",
+    "replace": "更换凭证",
+    "remove": "移除凭证",
+    "download": "下载",
+    "openTab": "在新标签页打开 PDF",
+    "pdfReady": "PDF 文档已准备好查看或下载。",
+    "invalidType": "仅支持 PDF、JPEG、PNG 或 WebP 文件。",
+    "tooLarge": "文件大小不能超过 5 MB。",
+    "loadError": "无法加载凭证。",
+    "demoUnavailable": "演示模式下不支持上传文件。"
+  },
+  "errors": {
+    "load": "无法加载该年份的账单。",
+    "save": "无法保存更改。",
+    "delete": "无法删除记录。",
+    "invalidAmount": "请输入大于或等于 0 的有效金额。",
+    "amountRequired": "请输入付款金额。"
+  }
+}

@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "Seguimiento del presupuesto familiar, gastos e ingresos.",
+      "bills": "Control mensual de facturas, pagos de servicios y comprobantes.",
       "rewards": "Dinero de bolsillo y recompensas para niños.",
       "meals": "Planificación semanal de comidas.",
       "recipes": "Libro de recetas familiar.",
@@ -89,6 +90,8 @@
     "recurring_expenses": "Gastos recurrentes",
     "recurring_expense_logs": "Marcas de gastos recurrentes",
     "kakeibo_months": "Meses de Kakeibo",
+    "bill_services": "Servicios de facturas",
+    "bill_payments": "Pagos de facturas",
     "family_posts": "Publicaciones familiares",
     "family_post_seen": "Estado de lectura de las publicaciones"
   },

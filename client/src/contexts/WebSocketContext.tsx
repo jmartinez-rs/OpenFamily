@@ -26,7 +26,8 @@ export type WsEntity =
     | 'rewards'
     | 'notes'
     | 'posts'
-    | 'pantry';
+    | 'pantry'
+    | 'bills';
 
 export type WsAction = 'created' | 'updated' | 'deleted';
 

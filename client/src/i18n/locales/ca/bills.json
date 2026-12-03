@@ -1,0 +1,107 @@
+{
+  "title": "Control de Factures",
+  "subtitle": "Feu el seguiment dels serveis de la llar, pagaments i comprovants mes a mes.",
+  "prevYear": "Any anterior",
+  "nextYear": "Any següent",
+  "manageServices": "Els meus serveis",
+  "stats": {
+    "paidYear": "Pagat enguany",
+    "paidMonths": "Mesos pagats",
+    "pendingMonths": "Mesos pendents o parcials",
+    "billsPaid": "Factures pagades"
+  },
+  "empty": {
+    "title": "Encara no hi ha serveis configurats",
+    "subtitle": "Afegiu els vostres serveis habituals (llum, aigua, gas, internet…) per controlar cada mes.",
+    "cta": "Configurar serveis"
+  },
+  "monthStatus": {
+    "empty": "Sense factures",
+    "pending": "Pendent",
+    "partial": "Parcial",
+    "paid": "Pagat"
+  },
+  "monthCard": {
+    "current": "Mes actual",
+    "progress": "{{paid}} / {{total}} pagats"
+  },
+  "monthDetail": {
+    "prevMonth": "Mes anterior",
+    "nextMonth": "Mes següent",
+    "empty": "No hi ha serveis ni factures registrades per a aquest mes."
+  },
+  "status": {
+    "paid": "Pagat",
+    "pending": "Pendent"
+  },
+  "services": {
+    "title": "Serveis de la llar",
+    "subtitle": "Els serveis apareixen automàticament cada mes a partir de la data escollida.",
+    "addTitle": "Nou servei",
+    "editTitle": "Editar servei",
+    "add": "Afegir servei",
+    "name": "Nom del servei",
+    "namePlaceholder": "Ex.: Llum, Aigua, Gas, Internet",
+    "defaultAmount": "Import estimat (opcional)",
+    "dueDay": "Dia habitual de venciment (opcional)",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "Venç el dia {{day}}",
+    "startFrom": "Actiu des de",
+    "applyFullYear": "Aplicar des de gener {{year}}",
+    "since": "Des de {{month}} {{year}}",
+    "activeList": "Serveis actius",
+    "archivedList": "Serveis arxivats",
+    "none": "Encara no hi ha serveis actius.",
+    "archive": "Arxivar servei",
+    "restore": "Restaurar",
+    "created": "Servei afegit",
+    "updated": "Servei actualitzat",
+    "deleted": "Servei eliminat",
+    "confirmDelete": "Voleu eliminar el servei «{{name}}»? Els pagaments ja registrats es conservaran a l'historial.",
+    "errors": {
+      "nameRequired": "Introduïu un nom per al servei."
+    }
+  },
+  "payment": {
+    "markPaidTitle": "Registrar pagament",
+    "editTitle": "Editar factura",
+    "addOneOffTitle": "Afegir factura puntual",
+    "addOneOff": "Afegir factura puntual",
+    "oneOffBadge": "Puntual",
+    "serviceName": "Servei",
+    "amount": "Import pagat",
+    "paidOn": "Data de pagament",
+    "paidOnDate": "Pagat el {{date}}",
+    "estimated": "Est. {{amount}}",
+    "notes": "Notes (opcional)",
+    "notesPlaceholder": "Número de referència, domiciliació…",
+    "markPaid": "Marcar com a pagat",
+    "savedPaid": "Pagament registrat",
+    "savedPending": "Factura desada com a pendent",
+    "deleted": "Factura eliminada",
+    "confirmDelete": "Voleu eliminar el registre de «{{name}}» d'aquest mes?"
+  },
+  "receipt": {
+    "label": "Comprovant",
+    "short": "Comprovant",
+    "hint": "PDF, JPG, PNG o WebP · màx. 5 MB",
+    "choose": "Adjuntar comprovant",
+    "view": "Veure comprovant",
+    "replace": "Substituir comprovant",
+    "remove": "Treure comprovant",
+    "download": "Descarregar",
+    "openTab": "Obrir el PDF en una pestanya nova",
+    "pdfReady": "Document PDF llest per visualitzar o descarregar.",
+    "invalidType": "Només s'accepten fitxers PDF, JPEG, PNG o WebP.",
+    "tooLarge": "El fitxer supera el límit de 5 MB.",
+    "loadError": "No s'ha pogut carregar el comprovant.",
+    "demoUnavailable": "La càrrega de fitxers està desactivada en mode demo."
+  },
+  "errors": {
+    "load": "No s'han pogut carregar les factures d'aquest any.",
+    "save": "No s'han pogut desar els canvis.",
+    "delete": "No s'ha pogut eliminar el registre.",
+    "invalidAmount": "Introduïu un import vàlid igual o superior a zero.",
+    "amountRequired": "Introduïu l'import pagat."
+  }
+}

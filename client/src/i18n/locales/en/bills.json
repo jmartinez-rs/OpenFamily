@@ -1,0 +1,107 @@
+{
+  "title": "Bills Control",
+  "subtitle": "Track household utility bills, payments and receipts month by month.",
+  "prevYear": "Previous year",
+  "nextYear": "Next year",
+  "manageServices": "My services",
+  "stats": {
+    "paidYear": "Paid this year",
+    "paidMonths": "Paid months",
+    "pendingMonths": "Pending or partial months",
+    "billsPaid": "Bills paid"
+  },
+  "empty": {
+    "title": "No services configured yet",
+    "subtitle": "Add your recurring bills (electricity, water, gas, internet…) to track each month.",
+    "cta": "Configure services"
+  },
+  "monthStatus": {
+    "empty": "No bills",
+    "pending": "Pending",
+    "partial": "Partial",
+    "paid": "Paid"
+  },
+  "monthCard": {
+    "current": "Current month",
+    "progress": "{{paid}} / {{total}} paid"
+  },
+  "monthDetail": {
+    "prevMonth": "Previous month",
+    "nextMonth": "Next month",
+    "empty": "No services or bills registered for this month."
+  },
+  "status": {
+    "paid": "Paid",
+    "pending": "Pending"
+  },
+  "services": {
+    "title": "Household services",
+    "subtitle": "Services appear automatically every month starting from the selected date.",
+    "addTitle": "New service",
+    "editTitle": "Edit service",
+    "add": "Add service",
+    "name": "Service name",
+    "namePlaceholder": "e.g. Electricity, Water, Gas, Internet",
+    "defaultAmount": "Estimated amount (optional)",
+    "dueDay": "Typical due day (optional)",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "Due day {{day}}",
+    "startFrom": "Active from",
+    "applyFullYear": "Apply from January {{year}}",
+    "since": "Since {{month}} {{year}}",
+    "activeList": "Active services",
+    "archivedList": "Archived services",
+    "none": "No active services yet.",
+    "archive": "Archive service",
+    "restore": "Restore",
+    "created": "Service added",
+    "updated": "Service updated",
+    "deleted": "Service deleted",
+    "confirmDelete": "Delete service \"{{name}}\"? Existing paid bills will remain in your history.",
+    "errors": {
+      "nameRequired": "Please enter a service name."
+    }
+  },
+  "payment": {
+    "markPaidTitle": "Record payment",
+    "editTitle": "Edit bill",
+    "addOneOffTitle": "Add one-off bill",
+    "addOneOff": "Add one-off bill",
+    "oneOffBadge": "One-off",
+    "serviceName": "Service",
+    "amount": "Amount paid",
+    "paidOn": "Payment date",
+    "paidOnDate": "Paid on {{date}}",
+    "estimated": "Est. {{amount}}",
+    "notes": "Notes (optional)",
+    "notesPlaceholder": "Reference number, auto-debit…",
+    "markPaid": "Mark paid",
+    "savedPaid": "Payment recorded",
+    "savedPending": "Bill saved as pending",
+    "deleted": "Bill deleted",
+    "confirmDelete": "Delete the \"{{name}}\" record for this month?"
+  },
+  "receipt": {
+    "label": "Receipt",
+    "short": "Receipt",
+    "hint": "PDF, JPG, PNG or WebP · max 5 MB",
+    "choose": "Attach receipt",
+    "view": "View receipt",
+    "replace": "Replace receipt",
+    "remove": "Remove receipt",
+    "download": "Download",
+    "openTab": "Open PDF in new tab",
+    "pdfReady": "PDF document ready to view or download.",
+    "invalidType": "Only PDF, JPEG, PNG or WebP files are accepted.",
+    "tooLarge": "The file exceeds the 5 MB limit.",
+    "loadError": "Could not load the receipt.",
+    "demoUnavailable": "Receipt uploads are disabled in demo mode."
+  },
+  "errors": {
+    "load": "Could not load bills for this year.",
+    "save": "Could not save the changes.",
+    "delete": "Could not delete the record.",
+    "invalidAmount": "Enter a valid non-negative amount.",
+    "amountRequired": "Enter the paid amount."
+  }
+}

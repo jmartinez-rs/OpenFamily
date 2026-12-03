@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "Family budget tracking, expenses and income.",
+      "bills": "Monthly tracking of household bills, payments and receipts.",
       "rewards": "Children's pocket money and rewards.",
       "meals": "Weekly meal planning.",
       "recipes": "The family's recipe book.",
@@ -89,6 +90,8 @@
     "recurring_expenses": "Recurring expenses",
     "recurring_expense_logs": "Recurring expense checks",
     "kakeibo_months": "Kakeibo months",
+    "bill_services": "Bill services",
+    "bill_payments": "Bill payments",
     "family_posts": "Family posts",
     "family_post_seen": "Post read status"
   },

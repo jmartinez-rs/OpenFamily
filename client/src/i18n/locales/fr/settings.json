@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "Suivi du budget familial, dépenses et revenus.",
+      "bills": "Suivi mensuel des factures du foyer, paiements et justificatifs.",
       "rewards": "Argent de poche et récompenses des enfants.",
       "meals": "Planification des repas de la semaine.",
       "recipes": "Carnet de recettes de la famille.",
@@ -89,6 +90,8 @@
     "recurring_expenses": "Dépenses récurrentes",
     "recurring_expense_logs": "Pointages des dépenses récurrentes",
     "kakeibo_months": "Mois Kakeibo",
+    "bill_services": "Services de facturation",
+    "bill_payments": "Paiements de factures",
     "family_posts": "Publications familiales",
     "family_post_seen": "État de lecture des publications"
   },

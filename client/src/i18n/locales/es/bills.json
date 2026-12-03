@@ -1,0 +1,107 @@
+{
+  "title": "Control de Facturas",
+  "subtitle": "Registrá los servicios del hogar, fechas de pago y comprobantes mes a mes.",
+  "prevYear": "Año anterior",
+  "nextYear": "Año siguiente",
+  "manageServices": "Mis servicios",
+  "stats": {
+    "paidYear": "Pagado en el año",
+    "paidMonths": "Meses pagados",
+    "pendingMonths": "Meses pendientes o parciales",
+    "billsPaid": "Facturas pagadas"
+  },
+  "empty": {
+    "title": "Todavía no hay servicios configurados",
+    "subtitle": "Agregá tus servicios habituales (Luz, Agua, Gas, Internet, ARQUI…) para controlar cada mes.",
+    "cta": "Configurar servicios"
+  },
+  "monthStatus": {
+    "empty": "Sin servicios",
+    "pending": "Pendiente",
+    "partial": "Parcial",
+    "paid": "Pagado"
+  },
+  "monthCard": {
+    "current": "Mes actual",
+    "progress": "{{paid}} / {{total}} pagados"
+  },
+  "monthDetail": {
+    "prevMonth": "Mes anterior",
+    "nextMonth": "Mes siguiente",
+    "empty": "No hay servicios ni facturas registradas en este mes."
+  },
+  "status": {
+    "paid": "Pagado",
+    "pending": "Pendiente"
+  },
+  "services": {
+    "title": "Servicios del hogar",
+    "subtitle": "Los servicios aparecen automáticamente cada mes desde la fecha elegida.",
+    "addTitle": "Nuevo servicio",
+    "editTitle": "Editar servicio",
+    "add": "Agregar servicio",
+    "name": "Nombre del servicio",
+    "namePlaceholder": "Ej.: Luz, Agua, Gas, Internet, ARQUI",
+    "defaultAmount": "Importe estimado (opcional)",
+    "dueDay": "Día habitual de vencimiento (opcional)",
+    "dueDayPlaceholder": "1–31",
+    "dueDayShort": "Vence día {{day}}",
+    "startFrom": "Activo desde",
+    "applyFullYear": "Aplicar desde enero {{year}}",
+    "since": "Desde {{month}} {{year}}",
+    "activeList": "Servicios activos",
+    "archivedList": "Servicios archivados",
+    "none": "Todavía no hay servicios activos.",
+    "archive": "Archivar servicio",
+    "restore": "Restaurar",
+    "created": "Servicio agregado",
+    "updated": "Servicio actualizado",
+    "deleted": "Servicio eliminado",
+    "confirmDelete": "¿Eliminar el servicio «{{name}}»? Los pagos ya registrados se conservarán en el historial.",
+    "errors": {
+      "nameRequired": "Ingresá el nombre del servicio."
+    }
+  },
+  "payment": {
+    "markPaidTitle": "Registrar pago",
+    "editTitle": "Editar factura",
+    "addOneOffTitle": "Agregar factura puntual",
+    "addOneOff": "Agregar factura puntual",
+    "oneOffBadge": "Puntual",
+    "serviceName": "Servicio",
+    "amount": "Importe abonado",
+    "paidOn": "Fecha de pago",
+    "paidOnDate": "Pagado el {{date}}",
+    "estimated": "Est. {{amount}}",
+    "notes": "Notas (opcional)",
+    "notesPlaceholder": "Número de comprobante, débito automático…",
+    "markPaid": "Marcar pagado",
+    "savedPaid": "Pago registrado",
+    "savedPending": "Factura guardada como pendiente",
+    "deleted": "Factura eliminada",
+    "confirmDelete": "¿Eliminar el registro de «{{name}}» de este mes?"
+  },
+  "receipt": {
+    "label": "Comprobante",
+    "short": "Comprobante",
+    "hint": "PDF, JPG, PNG o WebP · máx. 5 MB",
+    "choose": "Adjuntar comprobante",
+    "view": "Ver comprobante",
+    "replace": "Reemplazar comprobante",
+    "remove": "Quitar comprobante",
+    "download": "Descargar",
+    "openTab": "Abrir PDF en pestaña nueva",
+    "pdfReady": "Documento PDF listo para ver o descargar.",
+    "invalidType": "Solo se aceptan archivos PDF, JPEG, PNG o WebP.",
+    "tooLarge": "El archivo supera el límite de 5 MB.",
+    "loadError": "No se pudo cargar el comprobante.",
+    "demoUnavailable": "La carga de archivos está desactivada en el modo demo."
+  },
+  "errors": {
+    "load": "No se pudieron cargar las facturas del año.",
+    "save": "No se pudieron guardar los cambios.",
+    "delete": "No se pudo eliminar el registro.",
+    "invalidAmount": "Ingresá un importe válido mayor o igual a cero.",
+    "amountRequired": "Ingresá el importe abonado."
+  }
+}

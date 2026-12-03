@@ -38,6 +38,7 @@
     },
     "descriptions": {
       "budget": "Controle financeiro, despesas e receitas da família.",
+      "bills": "Controle mensal das contas da casa, pagamentos e comprovantes.",
       "rewards": "Pontuação e mesada para os filhos.",
       "meals": "Planejamento das refeições da semana.",
       "recipes": "Catálogo de receitas favoritas da casa.",
@@ -89,6 +90,8 @@
     "recurring_expenses": "Despesas recorrentes",
     "recurring_expense_logs": "Conferências de despesas recorrentes",
     "kakeibo_months": "Meses Kakeibo",
+    "bill_services": "Serviços de contas",
+    "bill_payments": "Pagamentos de contas",
     "family_posts": "Publicações da família",
     "family_post_seen": "Status de leitura das publicações"
   },

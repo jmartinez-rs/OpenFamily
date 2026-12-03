@@ -47,6 +47,8 @@ export interface DemoStore {
     rewardTransactions: Record<string, unknown>[];
     rewardSettings: Record<string, unknown>;
     rewardGoals: Record<string, unknown>[];
+    billServices: Record<string, unknown>[];
+    billPayments: Record<string, unknown>[];
 }
 
 export function createSeed(): DemoStore {
@@ -201,6 +203,22 @@ export function createSeed(): DemoStore {
         // Savings goal: Mia is saving for a video game (100 pts × 0.2 € = 20 € of 30 €).
         rewardGoals: [
             { id: 'g1', member_id: 'm-kid1', title: 'Jeu vidéo', emoji: '🎮', target_amount: 30, status: 'active', created_at: atTime(addDays(now, -14), 10), achieved_at: null },
+        ],
+        billServices: [
+            { id: 'bs1', name: 'Électricité', default_amount: 95, due_day: 5, start_year: y, start_month: 1, is_active: true, sort_order: 0 },
+            { id: 'bs2', name: 'Eau', default_amount: 42, due_day: 10, start_year: y, start_month: 1, is_active: true, sort_order: 1 },
+            { id: 'bs3', name: 'Gaz', default_amount: 68, due_day: 12, start_year: y, start_month: 1, is_active: true, sort_order: 2 },
+            { id: 'bs4', name: 'Internet', default_amount: 39.99, due_day: 15, start_year: y, start_month: 1, is_active: true, sort_order: 3 },
+        ],
+        billPayments: [
+            ...(m >= 0 ? [
+                { id: 'bp1', service_id: 'bs1', service_name: 'Électricité', year: y, month: 1, status: 'paid', amount: 94.5, paid_on: `${y}-01-05`, notes: null, has_receipt: false, receipt_id: null, receipt_file_name: null, receipt_mime_type: null, receipt_size_bytes: null },
+                { id: 'bp2', service_id: 'bs2', service_name: 'Eau', year: y, month: 1, status: 'paid', amount: 41.2, paid_on: `${y}-01-10`, notes: null, has_receipt: false, receipt_id: null, receipt_file_name: null, receipt_mime_type: null, receipt_size_bytes: null },
+                { id: 'bp3', service_id: 'bs3', service_name: 'Gaz', year: y, month: 1, status: 'paid', amount: 72, paid_on: `${y}-01-12`, notes: null, has_receipt: false, receipt_id: null, receipt_file_name: null, receipt_mime_type: null, receipt_size_bytes: null },
+                { id: 'bp4', service_id: 'bs4', service_name: 'Internet', year: y, month: 1, status: 'paid', amount: 39.99, paid_on: `${y}-01-15`, notes: null, has_receipt: false, receipt_id: null, receipt_file_name: null, receipt_mime_type: null, receipt_size_bytes: null },
+                { id: 'bp5', service_id: 'bs1', service_name: 'Électricité', year: y, month: m + 1, status: 'paid', amount: 96, paid_on: `${y}-${pad(m + 1)}-05`, notes: null, has_receipt: false, receipt_id: null, receipt_file_name: null, receipt_mime_type: null, receipt_size_bytes: null },
+                { id: 'bp6', service_id: 'bs4', service_name: 'Internet', year: y, month: m + 1, status: 'paid', amount: 39.99, paid_on: `${y}-${pad(m + 1)}-15`, notes: null, has_receipt: false, receipt_id: null, receipt_file_name: null, receipt_mime_type: null, receipt_size_bytes: null },
+            ] : []),
         ],
     };
 }

@@ -881,6 +881,80 @@ async function route(method: string, path: string, q: Record<string, string>, bo
         if (method === 'DELETE') { remove('pantry', seg[2]); return ok({}); }
     }
 
+    // ── Bills ───────────────────────────────────────────────────────────────────
+    if (path === '/api/bills/services' && method === 'GET') return ok(store.billServices);
+    if (path === '/api/bills/services' && method === 'POST') {
+        const now = new Date();
+        return ok(create('billServices', {
+            name: String(body.name || '').trim(),
+            default_amount: body.default_amount ?? null,
+            due_day: body.due_day ?? null,
+            start_year: Number(body.start_year ?? now.getFullYear()),
+            start_month: Number(body.start_month ?? now.getMonth() + 1),
+            is_active: true,
+            sort_order: Number(body.sort_order ?? 0),
+        }));
+    }
+    if (seg[1] === 'bills' && seg[2] === 'services' && seg.length === 4) {
+        if (method === 'PUT') return ok(update('billServices', seg[3], body));
+        if (method === 'DELETE') { remove('billServices', seg[3]); return ok({}); }
+    }
+    if (seg[1] === 'bills' && seg[2] === 'year' && seg.length === 4 && method === 'GET') {
+        const yr = parseInt(seg[3], 10) || new Date().getFullYear();
+        const services = store.billServices as Json[];
+        const payments = (store.billPayments as Json[]).filter((p) => Number(p.year) === yr);
+        const months = Array.from({ length: 12 }, (_, idx) => {
+            const month = idx + 1;
+            const mp = payments.filter((p) => Number(p.month) === month);
+            const recIds = new Set(mp.map((p) => p.service_id).filter(Boolean));
+            const missing = services.filter((s) => s.is_active && !recIds.has(s.id) && (Number(s.start_year) < yr || (Number(s.start_year) === yr && Number(s.start_month) <= month)));
+            const paidCount = mp.filter((p) => p.status === 'paid').length;
+            const totalCount = mp.length + missing.length;
+            const paidTotal = Math.round(mp.filter((p) => p.status === 'paid').reduce((s, p) => s + num(p.amount), 0) * 100) / 100;
+            const receiptCount = mp.filter((p) => Boolean(p.has_receipt)).length;
+            const status = totalCount === 0 ? 'empty' : paidCount === totalCount ? 'paid' : paidCount > 0 ? 'partial' : 'pending';
+            return { month, status, paidCount, totalCount, paidTotal, receiptCount };
+        });
+        return ok({
+            year: yr,
+            services,
+            payments,
+            months,
+            summary: {
+                year: yr,
+                paidTotal: Math.round(months.reduce((s, m) => s + m.paidTotal, 0) * 100) / 100,
+                paidMonths: months.filter((m) => m.status === 'paid').length,
+                partialMonths: months.filter((m) => m.status === 'partial').length,
+                pendingMonths: months.filter((m) => m.status === 'pending').length,
+                emptyMonths: months.filter((m) => m.status === 'empty').length,
+                paidBillsCount: months.reduce((s, m) => s + m.paidCount, 0),
+                totalBillsCount: months.reduce((s, m) => s + m.totalCount, 0),
+                receiptsCount: months.reduce((s, m) => s + m.receiptCount, 0),
+            },
+        });
+    }
+    if (path === '/api/bills/payments' && method === 'POST') {
+        return ok(create('billPayments', {
+            service_id: body.service_id || null,
+            service_name: body.service_name || 'Service',
+            year: Number(body.year),
+            month: Number(body.month),
+            status: body.status || 'paid',
+            amount: body.amount === null || body.amount === undefined ? null : num(body.amount),
+            paid_on: body.paid_on || null,
+            notes: body.notes || null,
+            has_receipt: false,
+            receipt_id: null,
+            receipt_file_name: null,
+            receipt_mime_type: null,
+            receipt_size_bytes: null,
+        }));
+    }
+    if (seg[1] === 'bills' && seg[2] === 'payments' && seg.length === 4) {
+        if (method === 'PUT') return ok(update('billPayments', seg[3], body));
+        if (method === 'DELETE') { remove('billPayments', seg[3]); return ok({}); }
+    }
+
     // ── Notifications ───────────────────────────────────────────────────────────
     if (path === '/api/notifications' && method === 'GET') return ok(store.notifications);
     if (path === '/api/notifications/unread-count') return ok({ count: (store.notifications as Json[]).filter((n) => !n.is_read).length });

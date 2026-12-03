@@ -21,6 +21,7 @@ import Planning from './pages/Planning';
 import Recipes from './pages/Recipes';
 import MealPlanning from './pages/MealPlanning';
 import Budget from './pages/Budget';
+import Bills from './pages/Bills';
 import Family from './pages/Family';
 import Settings from './pages/Settings';
 import More from './pages/More';
@@ -89,6 +90,7 @@ function App() {
                 <Route path="/meal-planning" element={moduleRoute('meals', <MealPlanning />)} />
                 <Route path="/pantry" element={moduleRoute('pantry', <Pantry />)} />
                 <Route path="/budget" element={moduleRoute('budget', <Budget />)} />
+                <Route path="/bills" element={moduleRoute('bills', <Bills />)} />
                 <Route path="/family" element={<Family />} />
                 <Route path="/settings" element={<Settings />} />
                 <Route path="/more" element={<More />} />
