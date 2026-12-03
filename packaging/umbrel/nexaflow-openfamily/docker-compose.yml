@@ -14,7 +14,7 @@ services:
   app:
     # The web interface, the API and PostgreSQL in one container. Its secrets
     # are generated on the first start and kept in /data.
-    image: ghcr.io/nexaflowfrance/openfamily:2.3.0@sha256:d363c5a169d6a01a0a258778b087e33c737eaa03587f5897cf5b282c55507f93
+    image: ghcr.io/nexaflowfrance/openfamily:2.4.0@sha256:32f7bed5ebae7b42c25136534de32877b9be9898ed12c7e19e0a9afd3339458a
     restart: on-failure
     stop_grace_period: 1m
     volumes:
