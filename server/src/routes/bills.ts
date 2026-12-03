@@ -51,20 +51,24 @@ const toNumberOrNull = (value: unknown): number | null => {
 };
 
 const mapService = (row: Record<string, any>) => ({
-    ...row,
+    id: String(row.id),
+    user_id: String(row.user_id),
+    name: String(row.name),
     default_amount: toNumberOrNull(row.default_amount),
     due_day: row.due_day === null || row.due_day === undefined ? null : Number(row.due_day),
     start_year: Number(row.start_year),
     start_month: Number(row.start_month),
     sort_order: Number(row.sort_order ?? 0),
     is_active: Boolean(row.is_active),
+    created_at: row.created_at,
+    updated_at: row.updated_at,
 });
 
 const mapPayment = (row: Record<string, any>) => ({
-    id: row.id,
-    user_id: row.user_id,
-    service_id: row.service_id ?? null,
-    service_name: row.service_name,
+    id: String(row.id),
+    user_id: String(row.user_id),
+    service_id: row.service_id ? String(row.service_id) : null,
+    service_name: String(row.service_name),
     year: Number(row.year),
     month: Number(row.month),
     status: row.status as 'pending' | 'paid',

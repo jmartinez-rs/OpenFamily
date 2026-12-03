@@ -196,7 +196,7 @@ const validDebitDay = (value: unknown): number | null => {
 
 const loadOwnedIds = async (
     client: PoolClient,
-    table: 'family_members' | 'recipes' | 'tasks' | 'recurring_expenses',
+    table: 'family_members' | 'recipes' | 'tasks' | 'recurring_expenses' | 'bill_services',
     ownerId: string
 ): Promise<Set<string>> => {
     const result = await client.query(
