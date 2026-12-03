@@ -22,7 +22,7 @@ beforeEach(async () => {
     parent = await registerWithPassword('parent@example.org');
     const childRow = await query(
         `INSERT INTO users (email, name, role, family_owner_id)
-         VALUES ('kid@example.org', 'Kid', 'child', $1)
+         VALUES ('kid@example.org', 'Kid', 'enfant', $1)
          RETURNING id, family_owner_id, token_version`,
         [parent.user.id],
     );
@@ -285,6 +285,10 @@ describe('permissions, family isolation and portable export/import', () => {
         expect(exported.body.data.bill_services).toHaveLength(1);
         expect(exported.body.data.bill_payments).toHaveLength(1);
         expect(exported.body.data.bill_receipts).toBeUndefined();
+
+        // Simulate importing on another server where those UUIDs do not exist yet.
+        await request(app).delete(`/api/bills/payments/${pay.body.data.id}`).set(bearer(parent.token));
+        await request(app).delete(`/api/bills/services/${svc.body.data.id}`).set(bearer(parent.token));
 
         const other = await registerWithPassword('import@example.org');
         const imported = await request(app).post('/api/data/import').set(bearer(other.token)).send(exported.body.data);

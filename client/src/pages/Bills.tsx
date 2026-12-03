@@ -31,7 +31,7 @@ const monthName = (month: number): string => {
 const Bills: React.FC = () => {
     const { t } = useTranslation(['bills', 'common']);
     const { user } = useAuth();
-    const isParent = user?.role === 'parent';
+    const isParent = Boolean(user?.is_owner) || (user?.role ?? '').toLowerCase() !== 'enfant';
     const currency = user?.currency || 'EUR';
 
     const now = new Date();
